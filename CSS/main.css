@@ -1,0 +1,69 @@
+/* Universal */
+* {
+    box-sizing: border-box;
+}
+
+/* Type selector */
+h1 {
+    color: navy;
+}
+
+/* Class selector */
+.highlight {
+    background: yellow;
+}
+
+/* ID selector */
+#main-title {
+    text-decoration: underline;
+}
+
+/* Attribute selector */
+a[target="_blank"] {
+    color: green;
+}
+
+/* Descendant selector */
+section p {
+    font-style: italic;
+}
+
+/* Child selector */
+ul > li {
+    list-style-type: square;
+}
+
+/* Adjacent sibling selector */
+h2 + p {
+    font-weight: bold;
+}
+
+/* General sibling selector */
+h2 ~ p {
+    color: gray;
+}
+
+/* Grouping selector */
+h1, h2 {
+    font-weight:900;}
+    
+.font
+{    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size:20px;
+    color: darkred;
+    text-align: center;
+    margin: 10px;
+    text-decoration: underline;
+    font-weight: bold;
+}
+ h1
+ {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-shadow: 5px 5px 8px  lightgray;
+    word-spacing: 4px;
+    font-style: italic;
+
+
+ }

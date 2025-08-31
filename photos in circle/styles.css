@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #f4f4f4;
+}
+
+#circle-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.circle-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;   /* makes it circular */
+  object-fit: cover;    /* fits image nicely */
+  border: 3px solid #333;
+}
+
+
+
+
