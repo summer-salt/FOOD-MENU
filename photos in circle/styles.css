@@ -1,25 +1,42 @@
-body {
+/* body {
   font-family: Arial, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
   min-height: 100vh;
   margin: 0;
-  background: #f4f4f4;
-}
+  background: #f4f4f4; */
 
-#circle-gallery {
-  display: flex;
+.container
+{
+  display:flexbox;
   justify-content: center;
+  align-items: center;
   gap: 20px;
+  padding: 20px;
 }
-
-.circle-img {
+.container {
+      width: 600px;
+      height: 300px;
+      border: 2px solid black;   
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin: 50px auto;        
+      background-color: lightyellow;
+    }
+.circle{
   width: 150px;
   height: 150px;
-  border-radius: 50%;   /* makes it circular */
-  object-fit: cover;    /* fits image nicely */
+  border-radius: 50%;   
+  object-fit;   
   border: 3px solid #333;
+}
+.circle img{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 
